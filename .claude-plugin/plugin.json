@@ -1,0 +1,8 @@
+{
+  "name": "idea-council",
+  "version": "1.0.0",
+  "description": "Convene a panel of clashing expert personas (as subagents) to debate a proposal, then have an impartial Chair rule on a verdict.",
+  "author": { "name": "Diwakar Ghoshal", "url": "https://www.linkedin.com/in/diwakar-ghoshal/" },
+  "license": "MIT",
+  "keywords": ["skill", "subagents", "review", "debate", "red-team", "decision-making"]
+}

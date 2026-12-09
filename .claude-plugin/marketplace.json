@@ -1,0 +1,11 @@
+{
+  "name": "idea-council",
+  "owner": { "name": "Diwakar Ghoshal" },
+  "plugins": [
+    {
+      "name": "idea-council",
+      "source": "./",
+      "description": "Stress-test proposals, plans, code or writing with a debating council of expert subagents and an impartial Chair."
+    }
+  ]
+}
