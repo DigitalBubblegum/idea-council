@@ -83,14 +83,14 @@ idea-council/
 ### Claude Code: as a plugin (recommended)
 
 ```bash
-/plugin marketplace add <your-github-username>/idea-council
+/plugin marketplace add DigitalBubblegum/idea-council
 /plugin install idea-council@idea-council
 ```
 
 ### Claude Code: as a standalone skill
 
 ```bash
-git clone https://github.com/<your-github-username>/idea-council.git
+git clone https://github.com/DigitalBubblegum/idea-council.git
 cp -r idea-council/skills/idea-council ~/.claude/skills/        # personal
 # or
 cp -r idea-council/skills/idea-council .claude/skills/          # per-project
